@@ -3,7 +3,7 @@
 ## Implementation of Breadth-First Search and Depth-First Search in Python.
 
 ## Algorithm
-'''
+```
 ALGORITHM BFS(graph, start)
     CREATE empty queue Q
     CREATE empty set visited
@@ -32,7 +32,7 @@ ALGORITHM DFS(graph, v, visited)
     END FOR
     ...
 END ALGORITHM
-'''
+```
 ## Run
 'DFS_and_BFS.py'
 
